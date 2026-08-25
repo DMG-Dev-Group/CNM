@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CNM — Copa Nexus Monospoto</title>
+<meta name="description" content="Portal oficial da CNM - Copa Nexus Monospoto. Notícias, calendário, hall da fama, equipes e classificação do campeonato de Monospoto Mobile.">
+
+<!-- Tipografia: Titillium Web (display/técnica, herança de HUDs de telemetria),
+     Inter (corpo de texto) e JetBrains Mono (dados/tempos, estilo torre de cronometragem) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,400;0,600;0,700;0,900;1,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css?v=20260807">
+</head>
+<body>
+ <!-- Splash Screen Container -->
+    <div id="splash-screen" class="splash-container">
+        <div class="logo-wrapper">
+            <!-- SVG Logo DMG -->
+            <svg width="905" height="272" viewBox="0 0 905 272" fill="none" xmlns="http://www.w3.org/2000/svg" class="dmg-logo">
+                <g class="letter-d">
+                    <path d="M152.426 6.60052C167.899 6.60052 182.292 9.3003 195.573 14.7333C208.808 20.1474 220.276 27.684 229.944 37.3486L230.846 38.2509C240.09 47.6236 247.33 58.7935 252.576 71.7236C258.133 85.0127 260.895 99.4737 260.895 115.069V156.202C260.894 171.911 258.135 186.431 252.576 199.723C247.16 212.954 239.623 224.419 229.957 234.085L229.95 234.092L229.944 234.099C220.275 243.647 208.806 251.124 195.573 256.537C182.292 261.97 167.899 264.671 152.426 264.671H29.0273C25.3808 264.671 21.9379 264.017 18.7324 262.682C15.6021 261.377 12.8306 259.601 10.4443 257.348L10.3818 257.289L10.3232 257.227C8.06944 254.84 6.2927 252.068 4.98828 248.937C3.65278 245.732 3.00004 242.29 3 238.643V32.6279C3 29.0833 3.6582 25.7009 4.98828 22.5087C6.2927 19.3781 8.06944 16.606 10.3232 14.2197L10.3525 14.1884L10.3828 14.1581C12.7751 11.7659 15.5664 9.90803 18.7324 8.58881C21.9379 7.25319 25.3808 6.60052 29.0273 6.60052H152.426Z" class="dmg-path d-outer" />
+                    <path d="M54.7031 212.968H152.426C161.004 212.968 168.709 211.615 175.577 208.96C182.619 206.166 188.603 202.332 193.57 197.475C198.524 192.515 202.335 186.611 204.999 179.728L205.009 179.705C207.781 172.719 209.191 164.898 209.191 156.202V115.069C209.191 106.496 207.783 98.7325 205.009 91.7421L204.993 91.7031C202.324 84.6969 198.511 78.8029 193.57 73.9716L193.547 73.9482C188.59 68.9914 182.627 65.1719 175.615 62.5009L175.589 62.4911L175.562 62.4804C168.698 59.7128 161 58.3036 152.426 58.3036H54.7031V212.968Z" class="dmg-path d-inner" />
+                </g>
+                <g class="letter-m">
+                    <path d="M563.19 4.87201C568.424 2.82957 573.859 2.46429 579.412 3.74799L579.95 3.87689L579.999 3.88959L580.047 3.90326C585.593 5.48778 590.176 8.61454 593.727 13.2167C597.303 17.8534 599.098 23.1887 599.098 29.1122V264.671H547.043V122.902L471.616 255.595C469.349 259.712 466.122 262.874 461.981 265.019L461.982 265.02C458.019 267.134 453.723 268.186 449.145 268.186C444.668 268.186 440.433 267.127 436.482 265.02L436.464 265.011L436.445 265C432.529 262.839 429.447 259.674 427.203 255.6L351.422 122.859V264.671H299.719V29.1122C299.719 23.2166 301.437 17.897 304.881 13.2607L304.897 13.2382L304.914 13.2167C308.478 8.59759 313.132 5.4767 318.787 3.89838L318.843 3.88275L318.898 3.86908C321.642 3.21596 324.402 3.01339 327.168 3.26654C329.927 3.40335 332.575 3.99568 335.094 5.04584C337.73 5.98165 340.115 7.37273 342.232 9.20892C344.271 10.8658 345.991 12.8676 347.4 15.1874L347.679 15.6552L347.683 15.663L449.145 192.021L550.606 15.663L550.623 15.6337L550.641 15.6054C553.662 10.6134 557.855 7.00578 563.167 4.8808L563.179 4.87689L563.19 4.87201Z" class="dmg-path m-main" />
+                </g>
+                <g class="letter-g">
+                    <path d="M898.98 6.60052V58.3036H710.18C704.723 58.3036 701.022 59.7382 698.59 62.1708C696.177 64.5834 694.723 68.3827 694.723 74.1122V197.511C694.723 202.796 696.13 206.524 698.59 209.099C701.164 211.559 704.893 212.968 710.18 212.968H849.387V161.663H727.746V109.608H875.062C878.722 109.608 882.174 110.325 885.382 111.783C888.525 113.097 891.254 114.948 893.531 117.342C895.924 119.734 897.782 122.526 899.102 125.692H899.101C900.437 128.781 901.09 132.108 901.09 135.636V238.643C901.09 242.29 900.437 245.732 899.102 248.937C897.782 252.104 895.924 254.896 893.531 257.288C891.24 259.579 888.502 261.371 885.357 262.682C882.152 264.017 878.709 264.671 875.062 264.671H710.18C705.741 264.671 700.981 264.177 695.907 263.211L695.866 263.203L695.825 263.194C690.815 262.094 685.822 260.449 680.849 258.266L680.823 258.254C675.919 256.047 671.214 253.233 666.709 249.824L666.688 249.81L666.669 249.794C662.102 246.215 658.043 241.966 654.489 237.064L654.465 237.03L654.44 236.995C650.978 231.925 648.221 226.15 646.151 219.696L646.148 219.688L646.146 219.681C644.048 213.013 643.02 205.613 643.02 197.511V73.7607C643.02 69.3213 643.513 64.615 644.481 59.6503L644.486 59.624L644.492 59.5966C645.592 54.4631 647.242 49.4567 649.437 44.58C651.65 39.5434 654.533 34.7662 658.072 30.2499C661.436 25.9583 665.392 22.1646 669.928 18.8691L670.842 18.2167C675.919 14.6277 681.704 11.8054 688.17 9.73138C694.73 7.62723 702.079 6.60052 710.18 6.60052H898.98Z" class="dmg-path g-main" />
+                </g>
+            </svg>
+            <div class="subtext">development group</div>
+        </div>
+    </div>
+<!-- ======================= HEADER ======================= -->
+<header class="header" id="siteHeader">
+  <div class="header__inner container">
+    <a href="#top" class="logo" aria-label="CNM - Copa Nexus Monospoto, página inicial">
+      <svg class="logo__mark" viewBox="0 0 40 40" width="34" height="34" aria-hidden="true">
+        <path d="M2 34 L16 6 L24 6 L14 28 L26 28 L38 6" fill="none" stroke="#E10600" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter"/>
+        <path d="M20 34 L34 34" stroke="#E10600" stroke-width="4"/>
+      </svg>
+      <span class="logo__wordmark">
+        <span class="logo__wordmark-main">CNM</span>
+        <span class="logo__wordmark-sub">Copa Nexus Monospoto</span>
+      </span>
+    </a>
+
+    <nav class="nav" id="siteNav" aria-label="Navegação principal">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="#noticias">Notícias</a></li>
+        <li><a class="nav__link" href="#calendario">Calendário</a></li>
+        <li><a class="nav__link" href="#hall-da-fama">Hall da Fama</a></li>
+        <li><a class="nav__link" href="#equipes">Equipes</a></li>
+        <li><a class="nav__link" href="#classificacao">Classificação</a></li>
+        <li><a class="nav__link nav__link--admin" href="login.html">Admin</a></li>
+      </ul>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="siteNav">
+      <span class="nav-toggle__bar"></span>
+      <span class="nav-toggle__bar"></span>
+      <span class="nav-toggle__bar"></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ======================= HERO ======================= -->
+  <section class="hero">
+    <div class="hero__backdrop" aria-hidden="true">
+      <div class="hero__grid"></div>
+      <div class="hero__arcs"></div>
+      <svg class="hero__trace" viewBox="0 0 1200 600" preserveAspectRatio="none" aria-hidden="true">
+        <path class="hero__trace-path" d="M-50,520 L180,520 L260,380 L420,380 L480,460 L700,460 L760,240 L980,240 L1040,120 L1300,120" fill="none" stroke="#E10600" stroke-width="3"/>
+      </svg>
+      <div class="hero__vignette"></div>
+    </div>
+
+    <div class="hero__content container">
+      <p class="hero__eyebrow" data-animate>TEMPORADA 2026 · GRID OFICIAL</p>
+      <h1 class="hero__title">
+        <span class="hero__title-line" data-animate>CNM</span>
+        <span class="hero__title-line hero__title-line--accent" data-animate style="--d:1">COPA NEXUS MONOSPOTO</span>
+      </h1>
+      <p class="hero__slogan" data-animate style="--d:2">Onde nascem as lendas do Monospoto.</p>
+      <div class="hero__actions" data-animate style="--d:3">
+        <a href="#calendario" class="btn btn--primary">Ver Calendário</a>
+        <a href="#hall-da-fama" class="btn btn--ghost">Hall da Fama</a>
+      </div>
+    </div>
+
+    <button class="hero__scroll-cue" id="scrollCue" aria-label="Rolar para o próximo conteúdo">
+      <span></span>
+    </button>
+  </section>
+
+  <!-- ======================= ÚTIMO VENCEDOR ======================= -->
+  <section class="section section--alt" id="ultimo-vencedor">
+    <div class="container">
+      <div class="section-head" data-animate>
+        <div class="sector" aria-hidden="true">
+          <span class="sector__tick"></span>
+          <span class="sector__line"><span class="sector__blip"></span></span>
+          <span class="sector__tick"></span>
+        </div>
+        <p class="section-head__eyebrow">SETOR 00 — DESTAQUE</p>
+        <h2 class="section-head__title">Vencedor da Última Corrida</h2>
+      </div>
+
+      <div class="winner-container" id="winnerContainer" data-animate style="--d:1">
+        <!-- Conteúdo injetado via script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= NOTÍCIAS ======================= -->
+  <section class="section" id="noticias">
+    <div class="container">
+      <div class="section-head" data-animate>
+        <div class="sector" aria-hidden="true">
+          <span class="sector__tick"></span>
+          <span class="sector__line"><span class="sector__blip"></span></span>
+          <span class="sector__tick"></span>
+        </div>
+        <p class="section-head__eyebrow">SETOR 01 — REDAÇÃO CNM</p>
+        <h2 class="section-head__title">Últimas Notícias</h2>
+      </div>
+
+      <div class="slider" id="newsSlider" data-animate style="--d:1">
+        <div class="slider__viewport">
+          <div class="slider__track" id="sliderTrack">
+            <!-- slides injetados via script.js a partir de NEWS_DATA -->
+          </div>
+        </div>
+
+        <button class="slider__arrow slider__arrow--prev" id="prevSlide" aria-label="Notícia anterior">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path d="M15 4 L7 12 L15 20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"/></svg>
+        </button>
+        <button class="slider__arrow slider__arrow--next" id="nextSlide" aria-label="Próxima notícia">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path d="M9 4 L17 12 L9 20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"/></svg>
+        </button>
+
+        <div class="slider__dots" id="sliderDots" role="tablist" aria-label="Selecionar notícia"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= CALENDÁRIO ======================= -->
+  <section class="section section--alt" id="calendario">
+    <div class="container">
+      <div class="section-head" data-animate>
+        <div class="sector" aria-hidden="true">
+          <span class="sector__tick"></span>
+          <span class="sector__line"><span class="sector__blip"></span></span>
+          <span class="sector__tick"></span>
+        </div>
+        <p class="section-head__eyebrow">SETOR 02 — CALENDÁRIO</p>
+        <h2 class="section-head__title">Calendário da Temporada</h2>
+      </div>
+
+      <div class="calendar">
+        <!-- Card dominante da próxima corrida -->
+        <article class="race-feature" id="raceFeature" data-animate style="--d:1">
+          <div class="race-feature__banner">
+            <svg class="race-feature__circuit" viewBox="0 0 300 160" preserveAspectRatio="none" aria-hidden="true">
+              <path id="featureCircuitPath" d="M20,120 L60,120 L80,80 L140,80 L150,60 L220,60 L235,90 L280,90 L280,40 L250,40" fill="none" stroke="#E10600" stroke-width="3"/>
+            </svg>
+            <span class="race-feature__badge" id="featureBadge">Próxima</span>
+          </div>
+
+          <div class="race-feature__body">
+            <p class="race-feature__circuit-name" id="featureCircuit">Circuito Deserto Rubro</p>
+            <h3 class="race-feature__name" id="featureName">GP Deserto Rubro</h3>
+
+            <div class="race-feature__meta">
+              <span id="featureDate">26 de julho, 2026</span>
+              <span class="race-feature__dot" aria-hidden="true">•</span>
+              <span id="featureTime">20:00 (horário local)</span>
+            </div>
+
+            <div class="race-feature__status" id="featureStatusBlock">
+              <!-- countdown ou mensagem de status injetado via JS -->
+            </div>
+
+            <a href="#" class="btn btn--primary btn--sm" id="featureCta">Ver detalhes</a>
+          </div>
+        </article>
+
+        <!-- Lista de próximas corridas -->
+        <div class="race-list" id="raceList" data-animate style="--d:2">
+          <!-- itens injetados via script.js a partir de RACES_DATA -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= HALL DA FAMA ======================= -->
+  <section class="section" id="hall-da-fama">
+    <div class="container">
+      <div class="section-head" data-animate>
+        <div class="sector" aria-hidden="true">
+          <span class="sector__tick"></span>
+          <span class="sector__line"><span class="sector__blip"></span></span>
+          <span class="sector__tick"></span>
+        </div>
+        <p class="section-head__eyebrow">SETOR 03 — LENDAS DO GRID</p>
+        <h2 class="section-head__title">Hall da Fama dos Pilotos</h2>
+      </div>
+    </div>
+
+    <div class="legends" data-animate style="--d:1">
+      <p class="legends__hint">arraste para explorar</p>
+      <div class="carousel" id="driverCarousel">
+        <div class="carousel__track" id="carouselTrack">
+          <!-- cards injetados via script.js a partir de DRIVERS_DATA (duplicados p/ loop infinito) -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= EQUIPES ======================= -->
+  <section class="section section--alt" id="equipes">
+    <div class="container">
+      <div class="section-head" data-animate>
+        <div class="sector" aria-hidden="true">
+          <span class="sector__tick"></span>
+          <span class="sector__line"><span class="sector__blip"></span></span>
+          <span class="sector__tick"></span>
+        </div>
+        <p class="section-head__eyebrow">SETOR 04 — ESCUDERIAS</p>
+        <h2 class="section-head__title">Equipes</h2>
+      </div>
+
+      <div class="slider slider--teams" id="teamsSlider" data-animate style="--d:1">
+        <div class="slider__viewport">
+          <div class="slider__track" id="teamsTrack">
+            <!-- slides injetados via script.js a partir de TEAMS_DATA -->
+          </div>
+        </div>
+        <button class="slider__arrow slider__arrow--prev" id="teamsPrev" aria-label="Equipe anterior">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path d="M15 4 L7 12 L15 20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"/></svg>
+        </button>
+        <button class="slider__arrow slider__arrow--next" id="teamsNext" aria-label="Próxima equipe">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path d="M9 4 L17 12 L9 20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"/></svg>
+        </button>
+        <div class="slider__dots" id="teamsDots" role="tablist" aria-label="Selecionar equipe"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= CLASSIFICAÇÃO ======================= -->
+  <section class="section" id="classificacao">
+    <div class="container">
+      <div class="section-head" data-animate>
+        <div class="sector" aria-hidden="true">
+          <span class="sector__tick"></span>
+          <span class="sector__line"><span class="sector__blip"></span></span>
+          <span class="sector__tick"></span>
+        </div>
+        <p class="section-head__eyebrow">SETOR 05 — APURAÇÃO</p>
+        <h2 class="section-head__title">Classificação de Pilotos</h2>
+      </div>
+
+      <div class="standings" data-animate style="--d:1">
+        <table class="standings__table">
+          <thead>
+            <tr>
+              <th scope="col">Pos.</th>
+              <th scope="col">Piloto</th>
+              <th scope="col">Equipe</th>
+              <th scope="col">Pontos</th>
+            </tr>
+          </thead>
+          <tbody id="standingsBody">
+            <!-- linhas injetadas via script.js a partir de STANDINGS_DATA -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= NOSSO TIME ======================= -->
+  <section class="section section--alt" id="nosso-time">
+    <div class="container">
+      <div class="section-head" data-animate>
+        <div class="sector" aria-hidden="true">
+          <span class="sector__tick"></span>
+          <span class="sector__line"><span class="sector__blip"></span></span>
+          <span class="sector__tick"></span>
+        </div>
+        <p class="section-head__eyebrow">SETOR 06 — ESTRUTURA</p>
+        <h2 class="section-head__title">Nosso Time</h2>
+      </div>
+
+      <div class="slider slider--compact" id="teamSlider" data-animate style="--d:1">
+        <div class="slider__viewport">
+          <div class="slider__track" id="teamTrack">
+            <!-- Conteúdo injetado via script.js -->
+          </div>
+        </div>
+
+        <button class="slider__arrow slider__arrow--prev" id="teamPrev" aria-label="Cargo anterior">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path d="M15 4 L7 12 L15 20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"/></svg>
+        </button>
+        <button class="slider__arrow slider__arrow--next" id="teamNext" aria-label="Próximo cargo">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path d="M9 4 L17 12 L9 20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"/></svg>
+        </button>
+
+        <div class="slider__dots" id="teamDots" role="tablist" aria-label="Selecionar cargo"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= PATROCINADORES E PARCERIAS ======================= -->
+  <section class="section" id="patrocinadores">
+    <div class="container">
+      <div class="section-head" data-animate>
+        <div class="sector" aria-hidden="true">
+          <span class="sector__tick"></span>
+          <span class="sector__line"><span class="sector__blip"></span></span>
+          <span class="sector__tick"></span>
+        </div>
+        <p class="section-head__eyebrow">SETOR 07 — APOIO</p>
+        <h2 class="section-head__title">Patrocinadores e Parcerias</h2>
+      </div>
+
+      <div class="slider slider--compact" id="sponsorSlider" data-animate style="--d:1">
+        <div class="slider__viewport">
+          <div class="slider__track" id="sponsorTrack">
+            <!-- Conteúdo injetado via script.js -->
+          </div>
+        </div>
+
+        <button class="slider__arrow slider__arrow--prev" id="sponsorPrev" aria-label="Apoio anterior">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path d="M15 4 L7 12 L15 20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"/></svg>
+        </button>
+        <button class="slider__arrow slider__arrow--next" id="sponsorNext" aria-label="Próximo apoio">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path d="M9 4 L17 12 L9 20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"/></svg>
+        </button>
+
+        <div class="slider__dots" id="sponsorDots" role="tablist" aria-label="Selecionar apoio"></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ======================= RODAPÉ ======================= -->
+<footer class="footer">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <a href="#top" class="logo logo--footer" aria-label="CNM - Copa Nexus Monospoto, página inicial">
+        <svg class="logo__mark" viewBox="0 0 40 40" width="30" height="30" aria-hidden="true">
+          <path d="M2 34 L16 6 L24 6 L14 28 L26 28 L38 6" fill="none" stroke="#E10600" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter"/>
+          <path d="M20 34 L34 34" stroke="#E10600" stroke-width="4"/>
+        </svg>
+        <span class="logo__wordmark">
+          <span class="logo__wordmark-main">CNM</span>
+          <span class="logo__wordmark-sub">Copa Nexus Monospoto</span>
+        </span>
+      </a>
+      <p class="footer__tagline">O portal oficial do campeonato de Monospoto Mobile.</p>
+
+      <div class="footer__social" aria-label="Redes sociais da CNM">
+        <a href="#" class="social-link" aria-label="CNM no Instagram">
+          <svg viewBox="0 0 24 24" width="18" height="18"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor"/></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="CNM no YouTube">
+          <svg viewBox="0 0 24 24" width="18" height="18"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 9.2 L15.5 12 L10 14.8 Z" fill="currentColor"/></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="CNM no X">
+          <svg viewBox="0 0 24 24" width="18" height="18"><path d="M4 4 L20 20 M20 4 L4 20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="CNM no Discord">
+          <svg viewBox="0 0 24 24" width="18" height="18"><rect x="3" y="7" width="18" height="11" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="9" cy="12.5" r="1.4" fill="currentColor"/><circle cx="15" cy="12.5" r="1.4" fill="currentColor"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <nav class="footer__links" aria-label="Links rápidos">
+      <p class="footer__links-title">Links rápidos</p>
+      <ul>
+        <li><a href="#noticias">Notícias</a></li>
+        <li><a href="#calendario">Calendário</a></li>
+        <li><a href="#hall-da-fama">Hall da Fama</a></li>
+        <li><a href="#equipes">Equipes</a></li>
+        <li><a href="#classificacao">Classificação</a></li>
+        <li><a href="regulamento.html">Regulamento</a></li>
+        <li><a href="#">Contato</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer__meta">
+      <p class="footer__season">Temporada 2026</p>
+      <p class="footer__copyright">© <span id="footerYear">2026</span> CNM — Copa Nexus Monospoto. Todos os direitos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+<script defer src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script defer src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script defer src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script defer src="firebase-config.js?v=20260807"></script>
+<script defer src="firebase-data.js?v=20260807"></script>
+<!-- GSAP CDN -->
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script defer src="script.js?v=20260807"></script>
+</body>
+</html>
